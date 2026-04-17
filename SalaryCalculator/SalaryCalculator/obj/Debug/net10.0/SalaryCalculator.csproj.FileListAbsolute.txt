@@ -1,0 +1,14 @@
+C:\Users\lab_services_student\source\repos\SalaryCalculator\SalaryCalculator\bin\Debug\net10.0\SalaryCalculator.exe
+C:\Users\lab_services_student\source\repos\SalaryCalculator\SalaryCalculator\bin\Debug\net10.0\SalaryCalculator.deps.json
+C:\Users\lab_services_student\source\repos\SalaryCalculator\SalaryCalculator\bin\Debug\net10.0\SalaryCalculator.runtimeconfig.json
+C:\Users\lab_services_student\source\repos\SalaryCalculator\SalaryCalculator\bin\Debug\net10.0\SalaryCalculator.dll
+C:\Users\lab_services_student\source\repos\SalaryCalculator\SalaryCalculator\bin\Debug\net10.0\SalaryCalculator.pdb
+C:\Users\lab_services_student\source\repos\SalaryCalculator\SalaryCalculator\obj\Debug\net10.0\SalaryCalculator.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\lab_services_student\source\repos\SalaryCalculator\SalaryCalculator\obj\Debug\net10.0\SalaryCalculator.AssemblyInfoInputs.cache
+C:\Users\lab_services_student\source\repos\SalaryCalculator\SalaryCalculator\obj\Debug\net10.0\SalaryCalculator.AssemblyInfo.cs
+C:\Users\lab_services_student\source\repos\SalaryCalculator\SalaryCalculator\obj\Debug\net10.0\SalaryCalculator.csproj.CoreCompileInputs.cache
+C:\Users\lab_services_student\source\repos\SalaryCalculator\SalaryCalculator\obj\Debug\net10.0\SalaryCalculator.dll
+C:\Users\lab_services_student\source\repos\SalaryCalculator\SalaryCalculator\obj\Debug\net10.0\refint\SalaryCalculator.dll
+C:\Users\lab_services_student\source\repos\SalaryCalculator\SalaryCalculator\obj\Debug\net10.0\SalaryCalculator.pdb
+C:\Users\lab_services_student\source\repos\SalaryCalculator\SalaryCalculator\obj\Debug\net10.0\SalaryCalculator.genruntimeconfig.cache
+C:\Users\lab_services_student\source\repos\SalaryCalculator\SalaryCalculator\obj\Debug\net10.0\ref\SalaryCalculator.dll
